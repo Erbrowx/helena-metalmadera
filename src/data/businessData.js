@@ -367,6 +367,18 @@ export const galleryProjects = [
     whatsappMessage:
       "Hola, me gustaria cotizar un trabajo de fabricacion en metalmecanica y soldadura.",
   },
+  {
+    id: 9,
+    title: "Letrero Monumental CALI",
+    category: "Avisos 3D y Fachadas",
+    location: "Cali, Valle del Cauca",
+    description:
+      "Fabricación de letras corpóreas monumentales en acero con acabado dorado e iluminación LED para exterior.",
+    images: ["/images/proyecto-cali.webp"],
+    tags: ["Letras Monumentales", "Iluminación LED", "Acero y Madera", "Exterior"],
+    whatsappMessage:
+      "Hola, vi el proyecto del Letrero Monumental CALI y me gustaria cotizar un letrero monumental similar.",
+  },
 ].map((proj) => ({
   ...proj,
   // La portada siempre es la primera foto del arreglo — sincronización automática
