@@ -35,9 +35,11 @@ export const business = {
   // Redes sociales oficiales
   instagram: "https://www.instagram.com/helena_metalmadera",
   instagramHandle: "@helena_metalmadera",
+  instagramLabel: "Instagram Oficial",
 
   // EDITABLE - VALIDAR CON CLIENTE: si la URL no comienza con "http", los botones de Facebook se ocultan automáticamente
   facebook: "https://www.facebook.com/helenametalmadera",
+  facebookLabel: "Facebook Oficial",
 
   // EDITABLE - VALIDAR CON CLIENTE: correo corporativo opcional
   email: "",

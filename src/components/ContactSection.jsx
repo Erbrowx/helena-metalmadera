@@ -108,7 +108,7 @@ export default function ContactSection() {
                   className="flex-1 flex items-center justify-center gap-2.5 bg-gradient-to-r from-purple-900/40 to-pink-900/40 hover:from-purple-800/50 hover:to-pink-800/50 border border-purple-700/50 hover:border-pink-500/70 text-white font-semibold px-4 py-3 rounded-xl transition-all duration-200"
                 >
                   <InstagramIcon className="w-5 h-5 text-pink-400" />
-                  <span className="text-sm">{business.instagramHandle}</span>
+                  <span className="text-sm">{business.instagramLabel}</span>
                 </a>
 
                 {hasValidFacebook && (
@@ -119,7 +119,7 @@ export default function ContactSection() {
                     className="flex-1 flex items-center justify-center gap-2.5 bg-blue-900/30 hover:bg-blue-800/40 border border-blue-700/50 hover:border-blue-500/70 text-white font-semibold px-4 py-3 rounded-xl transition-all duration-200"
                   >
                     <FacebookIcon className="w-5 h-5 text-blue-400" />
-                    <span className="text-sm">Facebook Oficial</span>
+                    <span className="text-sm">{business.facebookLabel}</span>
                   </a>
                 )}
               </div>
