@@ -42,7 +42,7 @@ export default function Services() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">
-            Lo que <span className="text-amber-400">fabricamos</span> a tu medida
+            Avisos Metálicos, Letreros LED y <span className="text-amber-400">Muebles en Metal y Madera</span> en Cali
           </h2>
           <p className="text-zinc-400 max-w-2xl mx-auto text-base sm:text-lg">
             Cada pieza se diseña, cala, suelda y ensambla con atención y fabricación directa para Cali y alrededores.

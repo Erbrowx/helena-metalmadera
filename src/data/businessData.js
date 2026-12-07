@@ -463,7 +463,7 @@ export const processSteps = [
 
 export const quoteSectionTexts = {
   badge: "Hablemos de tu proyecto",
-  title: "Cotiza gratis, sin compromiso",
+  title: "Cotiza tu Aviso 3D o Proyecto en Metal y Madera en Cali",
   subtitle:
     "Escríbenos por WhatsApp con tu idea o referencia visual. Recibe asesoría directa y propuesta clara en menos de 24 horas hábiles.",
   guideTitle: "¿Qué necesitas enviar para cotizar?",

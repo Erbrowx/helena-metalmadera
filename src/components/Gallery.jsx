@@ -260,7 +260,7 @@ export default function Gallery() {
               </span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">
-              Obras y Fabricación <span className="text-amber-400">en Taller</span>
+              Proyectos Reales: <span className="text-amber-400">Letras Corpóreas, Fachadas y Corte Láser</span> en Cali
             </h2>
             <p className="text-zinc-400 max-w-2xl mx-auto text-base sm:text-lg">
               Cada aviso, letra y pieza metálica fue diseñada, fabricada e instalada por nuestro equipo.

@@ -60,7 +60,7 @@ export default function Hero() {
             Corte Láser
             <span className="absolute bottom-1 left-0 right-0 h-1 bg-amber-500/70 rounded-full" />
           </span>{' '}
-          a tu Medida
+          en Cali a tu Medida
         </h1>
 
         {/* Propuesta de valor verídica y prudente */}

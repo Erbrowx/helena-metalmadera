@@ -41,7 +41,7 @@ export default function Testimonials() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">
-            Obras y Espacios que <span className="text-amber-400">Confían en Nosotros</span>
+            Empresas y Locales que <span className="text-amber-400">Confían en Nuestro Trabajo</span>
           </h2>
           <p className="text-zinc-400 max-w-2xl mx-auto text-base sm:text-lg">
             Respaldamos cada propuesta con experiencia técnica en obras de gran escala,

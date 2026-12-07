@@ -55,7 +55,7 @@ export default function ProcessAndBenefits() {
               </span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">
-              Tu tranquilidad es nuestra <span className="text-amber-400">garantía</span>
+              Taller Directo: <span className="text-amber-400">Garantía y Acabados de Fábrica</span>
             </h2>
             <p className="text-zinc-400 max-w-2xl mx-auto text-base sm:text-lg">
               Fabricación a medida para Cali y el Valle del Cauca, ofreciendo solidez estructural, acabados finos y precios directos sin intermediarios.
@@ -119,7 +119,7 @@ export default function ProcessAndBenefits() {
         <div>
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">
-              Así de ágil es <span className="text-amber-400">trabajar con nosotros</span>
+              Proceso de Diseño, <span className="text-amber-400">Fabricación e Instalación</span>
             </h2>
             <p className="text-zinc-400 max-w-2xl mx-auto text-base sm:text-lg">
               Desde el primer mensaje hasta la instalación en tu muro o fachada. Proceso transparente y sin complicaciones.
